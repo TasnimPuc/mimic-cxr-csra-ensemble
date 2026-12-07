@@ -1,0 +1,2 @@
+checkpoints/effb4_512_ft2/ens_inputs_effb4512v2.npz
+checkpoints/convnextv2_512_ft2/ens_inputs_convnextv2512v2.npz

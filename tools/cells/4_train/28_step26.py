@@ -1,0 +1,6 @@
+P_rfx = C.sig(C.tta_logit(S["reflacx"], TTA))
+G_RFX = C.gold_reflacx(P_rfx, S["reflacx"], C.A["name"], B=1000)
+G_RFX_T = C.gold_reflacx(P_rfx, S["reflacx"], C.A["name"], B=1000, subset="test")
+G_RFX_N = C.gold_reflacx(P_rfx, S["reflacx"], C.A["name"], B=1000, subset="nontest")
+_cmp = G_RFX_T[["cls", "AP_c4"]].merge(G_RFX_N[["cls", "AP_c4"]], on="cls", suffixes=("_test(unseen)", "_nontest"))
+print("\nleakage check (study-mode): unseen vs nontest AP -- boro gap na thakle leakage nogonno\n" + _cmp.round(3).to_string(index=False))

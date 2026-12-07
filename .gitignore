@@ -1,0 +1,35 @@
+# --- NEVER commit PhysioNet / VinDr / NODE21 data or anything derived at image or patient level ---
+*.parquet
+*.csv.gz
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar
+*.jpg
+*.jpeg
+*.dcm
+*.dicom
+*.pkl
+data/
+private/
+checkpoints/
+cache_512/
+ft/
+_export/
+private_*.zip
+results_*.zip
+results_for_github.zip
+private_backup.zip
+final_ensemble.pt
+# executed notebooks are tracked only after tools/sanitize_runs.py (no X-rays / identifiers; checked by the tests)
+_kaggle_runs_private/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+# aggregate result tables ARE allowed: results/tables/**/*.csv (counts 1-9 already shown as "<10")

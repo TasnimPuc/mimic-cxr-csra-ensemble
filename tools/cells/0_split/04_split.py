@@ -1,0 +1,11 @@
+GOLD_MODE = "study"     # what is removed from train for the gold sets: "study" (recommended) | "patient" | "image"
+OVERWRITE = True        # True = rebuild the split (only BEFORE any training)
+import importlib, ft_core as C; importlib.reload(C)
+store = C.Store()
+df = C.build_split(store, PHYS_USER, PHYS_PASS, gold_mode=GOLD_MODE, overwrite=OVERWRITE)   # ~10-20 min (severity regex over all reports)
+print("split meta:", store.read_json(f"{C.FT}/split/meta.json"))
+print("\n===== split (role) ====="); C.split_summary(df)
+print("\n===== gold set ====="); C.gold_summary(df)
+print("\nCheXpert vs NegBio disagreement (% of CheXpert positives, train):")
+_t = df[df.role == "train"]; _b = lambda a: __import__("numpy").where(a == 1, 1, __import__("numpy").where(a == -1, -1, 0))
+print({d: round(100 * ((_b(_t[f"st_{d}"].values) != _b(_t[f"nb_{d}"].values)) & (_t[f"st_{d}"].values == 1)).sum() / max((_t[f"st_{d}"] == 1).sum(), 1), 1) for d in C.DISEASE_LABELS})
