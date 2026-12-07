@@ -17,7 +17,7 @@ jobs:
           cache: pip
       - name: Install (CPU only)
         run: |
-          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install timm numpy pandas scikit-learn matplotlib pyarrow nbformat ipython pytest ruff
       - name: Lint (syntax errors and undefined names)
         run: ruff check --select E9,F63,F7,F82 src tools/build_notebooks.py tools/sanitize_runs.py tests
