@@ -10,7 +10,7 @@ matplotlib>=3.7
 pillow>=10.0
 pyarrow>=12
 requests>=2.31
-google-cloud-storage>=2.10
+google-cloud-storage>=3.17.3
 # relabelling (01): CheXbert + 4-bit LLM, run locally on the GPU
 transformers>=4.51
 accelerate>=0.30
