@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/mimic-cxr-csra-ensemble",
     "url": "https://github.com/TasnimPuc/mimic-cxr-csra-ensemble",
-    "generated": "2026-12-07T11:56Z",
+    "generated": "2026-12-14T05:12Z",
     "window_days": 90,
     "description": "Multi-label chest X-ray classification on MIMIC-CXR: EfficientNet-B4 + ConvNeXtV2 CSRA ensemble with CheXbert/LLM relabelling, VinDr-CXR/NODE21 box-supervised attention and gold-standard evaluation",
     "topics": [
@@ -33,10 +33,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-12-07T11:47:16Z",
-    "pushed": "2026-12-07T11:49:12Z",
-    "days_since_push": 0.0,
-    "commits_window": 1,
-    "commits_year": 1,
+    "pushed": "2026-12-07T12:01:59Z",
+    "days_since_push": 6.72,
+    "commits_window": 4,
+    "commits_year": 4,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -44,7 +44,7 @@
     "top_authors": [
       [
         "tasnimpuc",
-        1
+        3
       ]
     ],
     "community": {
@@ -67,7 +67,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 3,
-    "ci_runs": 3,
+    "ci_runs": 6,
     "ci_success_rate": 0.667,
     "releases": 0,
     "last_release": null,
@@ -76,11 +76,11 @@
     "api_calls": 18
   },
   "health": {
-    "score": 46,
+    "score": 49,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 15.0,
+        "score": 18.4,
         "max": 25
       },
       "community": {
