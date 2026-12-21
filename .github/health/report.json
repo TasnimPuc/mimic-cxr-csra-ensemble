@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/mimic-cxr-csra-ensemble",
     "url": "https://github.com/TasnimPuc/mimic-cxr-csra-ensemble",
-    "generated": "2026-12-14T05:12Z",
+    "generated": "2026-12-21T04:18Z",
     "window_days": 90,
     "description": "Multi-label chest X-ray classification on MIMIC-CXR: EfficientNet-B4 + ConvNeXtV2 CSRA ensemble with CheXbert/LLM relabelling, VinDr-CXR/NODE21 box-supervised attention and gold-standard evaluation",
     "topics": [
@@ -33,10 +33,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-12-07T11:47:16Z",
-    "pushed": "2026-12-07T12:01:59Z",
-    "days_since_push": 6.72,
-    "commits_window": 4,
-    "commits_year": 4,
+    "pushed": "2026-12-14T05:13:04Z",
+    "days_since_push": 6.96,
+    "commits_window": 5,
+    "commits_year": 5,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -67,8 +67,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 3,
-    "ci_runs": 6,
-    "ci_success_rate": 0.667,
+    "ci_runs": 7,
+    "ci_success_rate": 0.714,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -76,11 +76,11 @@
     "api_calls": 18
   },
   "health": {
-    "score": 49,
+    "score": 50,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 18.4,
+        "score": 19.0,
         "max": 25
       },
       "community": {
@@ -92,7 +92,7 @@
         "max": 20
       },
       "ci": {
-        "score": 13.0,
+        "score": 13.3,
         "max": 15
       },
       "releases": {
@@ -105,10 +105,6 @@
       }
     },
     "findings": [
-      {
-        "severity": "medium",
-        "text": "CI success rate on default branch only 67%."
-      },
       {
         "severity": "low",
         "text": "Missing contributing."
