@@ -1,15 +1,15 @@
 # Repo health: [TasnimPuc/mimic-cxr-csra-ensemble](https://github.com/TasnimPuc/mimic-cxr-csra-ensemble)
 
-**Score 50/100 · grade D**  
-![health](https://img.shields.io/badge/health-50%2F100-orange)  
-_2026-12-21T04:18Z · window 90 days · 18 API calls_
+**Score 51/100 · grade D**  
+![health](https://img.shields.io/badge/health-51%2F100-orange)  
+_2026-12-28T04:26Z · window 90 days · 18 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 19/25 | `████████░░` |
+| Activity | 19.6/25 | `████████░░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 6/20 | `███░░░░░░░` |
-| CI & dependency updates | 13.3/15 | `█████████░` |
+| CI & dependency updates | 13.5/15 | `█████████░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
@@ -28,8 +28,8 @@ _2026-12-21T04:18Z · window 90 days · 18 API calls_
 |---|---|
 | Stars / forks | 0 / 0 |
 | Language · licence | Jupyter Notebook · MIT |
-| Days since last push | 6.96 |
-| Commits (90 d / 365 d) | 5 / 5 |
+| Days since last push | 7.01 |
+| Commits (90 d / 365 d) | 6 / 6 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -37,7 +37,7 @@ _2026-12-21T04:18Z · window 90 days · 18 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 5 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 7 runs) | 3 · 71% |
+| Workflows · CI success (last 8 runs) | 3 · 75% |
 | Dependency bot | .github/dependabot.yml |
 | Releases · last · median gap | 0 · — · — |
 
